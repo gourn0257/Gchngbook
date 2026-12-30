@@ -44,7 +44,7 @@ const calendar = (kind) => {
     <p>뜨는 창에서 <b>구독</b>이나 <b>추가</b>를 누르세요.</p>
     <p>일정이 바뀌면 하루쯤 뒤<br>캘린더도 따라 바뀝니다.</p>
     <p>창이 안 뜨면 <a href="${url.href}">파일로 넣기</a></p></div>`;
-  return `<div class="cal"><a class="add" href="${url.href}" download="군산교회 2027 ${kind || "연간일정"}.ics">${what} ${ANDROID ? "캘린더에 넣기" : "캘린더 파일 받기"}</a>${ANDROID ? `
+  return `<div class="cal"><a class="add" href="${url.href}" download="고창교회 2027 ${kind || "연간일정"}.ics">${what} ${ANDROID ? "캘린더에 넣기" : "캘린더 파일 받기"}</a>${ANDROID ? `
     <p>받은 파일을 열어 <b>삼성 캘린더</b>를 고르고<br><b>추가</b>를 누르세요.</p>
     <p>파일은 <b>내 파일 › 다운로드</b>에도 있습니다.</p>
     <p>일정이 바뀌면 먼저 넣은 일정을<br>지우고 다시 넣어 주세요.</p>
