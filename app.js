@@ -84,7 +84,7 @@ const BLOCKS = {
       `<tr><th scope="row">${rich(r[0]).replace("\n", "<span>")}${r[0].includes("\n") ? "</span>" : ""}</th>${r.slice(1).map((c) => `<td>${rich(c)}</td>`).join("")}</tr>`).join("")}</tbody>`).join("")}</table>`,
   // 연간일정: 달을 누르면 그 달만, 「1년 전체」와 구분은 달마다 이어서. 두 달에 걸친 일정은 달을 골랐을 때 양쪽에 나온다
   year: (rows) => {
-    const kinds = ["총회행사", "전도집회", "회별", "부서별"], only = kinds.includes(view), one = Number(view);
+    const kinds = ["총회행사", "전도집회", "회별", "부서별", "봉사회", "어머니회", "은빛장년회", "청년회"], only = kinds.includes(view), one = Number(view);
     const list = (m) => rows.filter(([kind]) => !only || [].concat(kind).includes(view)).map(([kinds, when, name, more]) => {
       const kind = [].concat(kinds)[0]; // 구분이 둘이면 앞의 것을 적는다
       const { from, to, week, sundays } = span(when), next = new Date(2027, m, 1), first = m === 1 ? 0 : new Date(2027, m - 1, 1);
